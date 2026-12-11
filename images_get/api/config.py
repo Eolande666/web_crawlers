@@ -1,0 +1,3 @@
+import os
+
+UNSPLASH_ACCESS_KEY = os.environ["UNSPLASH_ACCESS_KEY"]

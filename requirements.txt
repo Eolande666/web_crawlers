@@ -1,0 +1,12 @@
+requests
+pandas
+numpy
+matplotlib
+openpyxl
+Flask
+Flask-WTF
+Flask-Bootstrap
+WTForms
+selenium
+tqdm
+notebook
